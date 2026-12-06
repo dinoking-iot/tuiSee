@@ -43,6 +43,8 @@ Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính n�
 1. Download tuiSee_v3.7.apk from the Assets section below.
 Tải file tuiSee_v3.7.apk ở mục Assets bên dưới.
 
+https://github.com/dinoking-iot/tuiSee/releases/tag/tuiSee3.7
+
 3. Open the file and tap Install (allow "Install from unknown sources" if prompted).
 Mở file vừa tải và nhấn Cài đặt (cho phép cài đặt từ nguồn không xác định nếu hệ thống hỏi).
 
