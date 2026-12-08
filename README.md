@@ -32,12 +32,6 @@ Tự do tạo danh sách phát cá nhân, lưu lịch sử xem ngay trên máy �
 Clean, modern interface with multi-language support and convenient remote playback controls.
 Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính năng điều khiển từ xa cực kỳ tiện lợi.
 
-🚀 What's Fixed in v3.7.0 / Điểm Nổi Bật Trên Bản Cập Nhật v3.7.0
-
-• Never Shows "0 Servers" / Tạm Biệt Lỗi "0 Servers": Expanded to 30+ built-in high-speed servers with automatic background refresh. (Mở rộng hơn 30 máy chủ tốc độ cao tích hợp sẵn, tự động làm mới ngầm).
-
-• No Audio-Only Drops / Không Bị Mất Hình: Keeps your video track locked and steady from start to finish. (Giữ luồng hình ảnh ổn định xuyên suốt, không bị nhảy sang chế độ chỉ phát tiếng).
-
 📲 Download & Install / Tải Về & Cài Đặt
 
 1. Download from the Assets section below.
