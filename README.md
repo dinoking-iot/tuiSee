@@ -1,4 +1,4 @@
-🔥 tuiSee v3.7.0 — Watch YouTube Ad-Free, Smooth & 4K Ready | Xem YouTube Không Quảng Cáo, Mượt Mà & Siêu Nhẹ
+🔥 tuiSee v3.9.0 — Watch YouTube Ad-Free, Smooth & 4K Ready | Xem YouTube Không Quảng Cáo, Mượt Mà & Siêu Nhẹ
 
 Tired of endless ads ruining your favorite videos? Meet tuiSee v3.7 — a featherweight Android app built with Rust & WebAssembly that lets you stream YouTube completely ad-free, download videos effortlessly, and enjoy crisp 4K quality without annoying interruptions!
 Chán ngấy cảnh quảng cáo chen ngang làm tụt cảm xúc khi đang xem video? Hãy trải nghiệm ngay tuiSee v3.7 — ứng dụng Android siêu nhẹ (chưa tới 200KB!) giúp bạn xem YouTube hoàn toàn không quảng cáo, tải video dễ dàng và tận hưởng độ phân giải lên tới 4K cực mượt!
@@ -40,10 +40,10 @@ Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính n�
 
 📲 Download & Install / Tải Về & Cài Đặt
 
-1. Download tuiSee_v3.7.apk from the Assets section below.
-Tải file tuiSee_v3.7.apk ở mục Assets bên dưới.
+1. Download from the Assets section below.
+Tải file ở mục Assets bên dưới.
 
-https://github.com/dinoking-iot/tuiSee/releases/tag/tuiSee3.7
+https://github.com/dinoking-iot/tuiSee/releases/tag/tuiSee3.9
 
 3. Open the file and tap Install (allow "Install from unknown sources" if prompted).
 Mở file vừa tải và nhấn Cài đặt (cho phép cài đặt từ nguồn không xác định nếu hệ thống hỏi).
