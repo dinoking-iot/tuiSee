@@ -1,7 +1,7 @@
 🔥 tuiSee v3.9 — Watch YouTube Ad-Free, Smooth & 4K Ready | Xem YouTube Không Quảng Cáo, Mượt Mà & Siêu Nhẹ
 
-Tired of endless ads ruining your favorite videos? Meet tuiSee v3.7 — a featherweight Android app built with Rust & WebAssembly that lets you stream YouTube completely ad-free, download videos effortlessly, and enjoy crisp 4K quality without annoying interruptions!
-Chán ngấy cảnh quảng cáo chen ngang làm tụt cảm xúc khi đang xem video? Hãy trải nghiệm ngay tuiSee v3.7 — ứng dụng Android siêu nhẹ (chưa tới 200KB!) giúp bạn xem YouTube hoàn toàn không quảng cáo, tải video dễ dàng và tận hưởng độ phân giải lên tới 4K cực mượt!
+Tired of endless ads ruining your favorite videos? Meet tuiSee — a featherweight Android app built with Rust & WebAssembly that lets you stream YouTube completely ad-free, download videos effortlessly, and enjoy crisp 4K quality without annoying interruptions!
+Chán ngấy cảnh quảng cáo chen ngang làm tụt cảm xúc khi đang xem video? Hãy trải nghiệm ngay tuiSee — ứng dụng Android siêu nhẹ (chưa tới 200KB!) giúp bạn xem YouTube hoàn toàn không quảng cáo, tải video dễ dàng và tận hưởng độ phân giải lên tới 4K cực mượt!
 
 🌟 Why You'll Love tuiSee / Tại Sao Bạn Sẽ Mê tuiSee?
 
@@ -16,8 +16,8 @@ Powered by a Rust + WebAssembly core, the entire APK is under 200 KB! It launche
 Được xây dựng trên lõi Rust + WebAssembly tối tân, toàn bộ file cài đặt nặng chưa tới 200 KB! Mở ứng dụng tức thì, siêu tiết kiệm pin và chạy mượt trên cả những dòng máy cấu hình thấp.
 
 • 🎬 Up to 4K Ultra HD & Smart AI Servers / Hỗ Trợ Lên Tới 4K & Máy Chủ AI Thông Minh:
-The upgraded v3.7 AI engine automatically finds the fastest, highest-resolution server (up to 4K/1080p) and guarantees zero "0 servers" errors. Even if public proxies go offline, direct streaming keeps your video playing non-stop.
-Hệ thống AI mới trên bản v3.7 tự động dò tìm máy chủ nhanh nhất, nét nhất (lên tới 4K/1080p) và loại bỏ hoàn toàn lỗi "0 servers". Kể cả khi máy chủ trung gian gặp sự cố, luồng phát trực tiếp vẫn đảm bảo video chạy xuyên suốt không gián đoạn.
+The upgraded AI engine automatically finds the fastest, highest-resolution server (up to 4K/1080p) and guarantees zero "0 servers" errors. Even if public proxies go offline, direct streaming keeps your video playing non-stop.
+Hệ thống AI mới tự động dò tìm máy chủ nhanh nhất, nét nhất (lên tới 4K/1080p) và loại bỏ hoàn toàn lỗi "0 servers". Kể cả khi máy chủ trung gian gặp sự cố, luồng phát trực tiếp vẫn đảm bảo video chạy xuyên suốt không gián đoạn.
 
 • 📥 Built-in Video Downloader / Tải Video Trực Tiếp Dễ Dàng:
 
@@ -28,9 +28,9 @@ Tải nhanh các video và bản nhạc yêu thích về điện thoại để x
 Organize your favorite channels into custom playlists, pick up right where you left off with local history, and customize your experience with built-in extensions.
 Tự do tạo danh sách phát cá nhân, lưu lịch sử xem ngay trên máy để bảo mật riêng tư và mở rộng tính năng linh hoạt.
 
-• 🌍 Multi-Language & Remote Control / Đa Ngôn Ngữ & Điều Khiển Từ Xa:
+• 🌍 Multi-Language & Remote Control / Đa Ngôn Ngữ & Điều Khiển Từ Xa trên TV:
 Clean, modern interface with multi-language support and convenient remote playback controls.
-Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính năng điều khiển từ xa cực kỳ tiện lợi.
+Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính năng điều khiển từ xa trên TV cực kỳ tiện lợi.
 
 📲 Download & Install / Tải Về & Cài Đặt
 
