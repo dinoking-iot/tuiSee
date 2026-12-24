@@ -46,3 +46,8 @@ Mở file vừa tải và nhấn Cài đặt (cho phép cài đặt từ nguồn
 Mở tuiSee và tận hưởng thế giới YouTube không quảng cáo!
 
 ⭐ If you enjoy tuiSee, don't forget to leave a Star on this repo! / Nếu bạn thấy tuiSee hữu ích, đừng quên tặng dự án 1 ngôi sao (Star) nhé!
+
+![Mô tả ảnh](tuisee1.png)
+![Mô tả ảnh](tuisee2.png)
+![Mô tả ảnh](tuisee3.png)
+![Mô tả ảnh](tuisee4.png)
