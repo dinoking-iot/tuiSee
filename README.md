@@ -3,7 +3,11 @@
 Tired of endless ads ruining your favorite videos? Meet tuiSee — a featherweight Android app built with Rust & WebAssembly that lets you stream YouTube completely ad-free, download videos effortlessly, and enjoy crisp 4K quality without annoying interruptions!
 Chán ngấy cảnh quảng cáo chen ngang làm tụt cảm xúc khi đang xem video? Hãy trải nghiệm ngay tuiSee — ứng dụng Android siêu nhẹ (chưa tới 200KB!) giúp bạn xem YouTube hoàn toàn không quảng cáo, tải video dễ dàng và tận hưởng độ phân giải lên tới 4K cực mượt!
 
+---
+
 🌟 Why You'll Love tuiSee / Tại Sao Bạn Sẽ Mê tuiSee?
+
+---
 
 • 🚫 100% Ad-Free Experience / Chặn Quảng Cáo Tuyệt Đối:
 
@@ -32,7 +36,11 @@ Tự do tạo danh sách phát cá nhân, lưu lịch sử xem ngay trên máy �
 Clean, modern interface with multi-language support and convenient remote playback controls.
 Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính năng điều khiển từ xa trên TV cực kỳ tiện lợi.
 
+---
+
 📲 Download & Install / Tải Về & Cài Đặt
+
+---
 
 1. Download from the Assets section below.
 Tải file ở mục Assets bên dưới.
