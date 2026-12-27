@@ -1,62 +1,92 @@
-# 🔥 tuiSee — Watch YouTube Ad-Free, Smooth & 4K Ready | Xem YouTube Không Quảng Cáo, Mượt Mà & Siêu Nhẹ
+<div align="center">
+<h1>📺 tuiSee</h1>
+<p>
+<img src="https://img.shields.io/badge/Platform-Android_%26_Android_TV-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
+<img src="https://img.shields.io/badge/Core-Rust_%2B_WebAssembly-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
+<img src="https://img.shields.io/badge/Version-v3.9.1-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/badge/Size-Under_200KB-brightgreen?style=for-the-badge" alt="Size" />
+<img src="https://img.shields.io/badge/Ad--Free-100%25_Blocked-orange?style=for-the-badge" alt="Ad-Free" />
+</p>
+</div>
 
-> Tired of endless ads ruining your favorite videos? Meet tuiSee — a featherweight Android app built with Rust & WebAssembly that lets you stream YouTube completely ad-free, download videos effortlessly, and enjoy crisp 4K quality without annoying interruptions!
 
-> Chán ngấy cảnh quảng cáo chen ngang làm tụt cảm xúc khi đang xem video? Hãy trải nghiệm ngay tuiSee — ứng dụng Android siêu nhẹ (chưa tới 200KB!) giúp bạn xem YouTube hoàn toàn không quảng cáo, tải video dễ dàng và tận hưởng độ phân giải lên tới 4K cực mượt!
+> EN: A featherweight Android & Android TV application under 200KB powered by Rust and WebAssembly for 100% ad-free YouTube streaming, 4K playback, and offline video downloads.
 
----
-
-🌟 Why You'll Love tuiSee / Tại Sao Bạn Sẽ Mê tuiSee?
-
----
-
-• 🚫 100% Ad-Free Experience / Chặn Quảng Cáo Tuyệt Đối:
-
-Built-in AdShield blocks all pre-roll, mid-roll, and banner ads automatically. Just tap and watch without ever hitting "Skip Ad".
-Công nghệ AdShield tích hợp sẵn tự động chặn đứng mọi quảng cáo đầu, giữa video và banner. Chỉ cần chạm và thưởng thức, không bao giờ phải bấm "Bỏ qua quảng cáo".
-
-• ⚡ Ultra-Lightweight & Blazing Fast / Siêu Nhẹ & Tốc Độ Bàn Thờ:
-
-Powered by a Rust + WebAssembly core, the entire APK is under 200 KB! It launches instantly, saves battery, and runs smoothly even on older phones.
-Được xây dựng trên lõi Rust + WebAssembly tối tân, toàn bộ file cài đặt nặng chưa tới 200 KB! Mở ứng dụng tức thì, siêu tiết kiệm pin và chạy mượt trên cả những dòng máy cấu hình thấp.
-
-• 🎬 Up to 4K Ultra HD & Smart AI Servers / Hỗ Trợ Lên Tới 4K & Máy Chủ AI Thông Minh:
-The upgraded AI engine automatically finds the fastest, highest-resolution server (up to 4K/1080p) and guarantees zero "0 servers" errors. Even if public proxies go offline, direct streaming keeps your video playing non-stop.
-Hệ thống AI mới tự động dò tìm máy chủ nhanh nhất, nét nhất (lên tới 4K/1080p) và loại bỏ hoàn toàn lỗi "0 servers". Kể cả khi máy chủ trung gian gặp sự cố, luồng phát trực tiếp vẫn đảm bảo video chạy xuyên suốt không gián đoạn.
-
-• 📥 Built-in Video Downloader / Tải Video Trực Tiếp Dễ Dàng:
-
-Save your favorite videos and music directly to your phone for offline viewing anytime, anywhere.
-Tải nhanh các video và bản nhạc yêu thích về điện thoại để xem ngoại tuyến mọi lúc, mọi nơi.
-
-• 📂 Playlists, History & Extensions / Danh Sách Phát, Lịch Sử & Tiện Ích Mở Rộng:
-Organize your favorite channels into custom playlists, pick up right where you left off with local history, and customize your experience with built-in extensions.
-Tự do tạo danh sách phát cá nhân, lưu lịch sử xem ngay trên máy để bảo mật riêng tư và mở rộng tính năng linh hoạt.
-
-• 🌍 Multi-Language & Remote Control / Đa Ngôn Ngữ & Điều Khiển Từ Xa trên TV:
-Clean, modern interface with multi-language support and convenient remote playback controls.
-Giao diện tinh gọn, hiện đại, hỗ trợ đa ngôn ngữ cùng tính năng điều khiển từ xa trên TV cực kỳ tiện lợi.
+> VI: Ứng dụng Android và Android TV siêu nhẹ dưới 200KB được xây dựng trên lõi Rust và WebAssembly, giúp xem YouTube không quảng cáo, phát video 4K mượt mà và tải xuống ngoại tuyến.
 
 ---
 
-📲 Download & Install / Tải Về & Cài Đặt
+📱 Screenshots / Giao diện thực tế
+
+<p align="center">
+<img src="./tuisee1.png" width="300" alt="tuiSee Screenshot 1" />
+<img src="./tuisee2.png" width="300" alt="tuiSee Screenshot 2" />
+<img src="./tuisee3.png" width="300" alt="tuiSee Screenshot 3" />
+<img src="./tuisee4.png" width="300" alt="tuiSee Screenshot 4" />
+</p>
 
 ---
 
-1. Download from the Assets section below.
-Tải file ở mục Assets bên dưới.
+📊 Technical Specs / Thông số kỹ thuật
 
-https://github.com/dinoking-iot/tuiSee/releases/tag/tuiSee3.9.1
+---
 
-3. Open the file and tap Install (allow "Install from unknown sources" if prompted).
-Mở file vừa tải và nhấn Cài đặt (cho phép cài đặt từ nguồn không xác định nếu hệ thống hỏi).
+• OS Support / Hệ điều hành: Android & Android TV
 
-5. Open tuiSee and enjoy ad-free YouTube!
-Mở tuiSee và tận hưởng thế giới YouTube không quảng cáo!
+• Core Engine / Lõi xử lý: Rust + WebAssembly
 
-⭐ If you enjoy tuiSee, don't forget to leave a Star on this repo! / Nếu bạn thấy tuiSee hữu ích, đừng quên tặng dự án 1 ngôi sao (Star) nhé!
+• Package Size / Dung lượng gói: Under 200 KB (Dưới 200 KB)
 
-![Mô tả ảnh](tuisee1.png)
-![Mô tả ảnh](tuisee2.png)
-![Mô tả ảnh](tuisee3.png)
-![Mô tả ảnh](tuisee4.png)
+• Max Resolution / Độ phân giải tối đa: Up to 4K Ultra HD (Lên tới 4K)
+
+• Root Access / Quyền hệ thống: Not required (Không cần root)
+
+---
+
+✨ Key Highlights / Điểm nổi bật
+
+---
+
+• 100% Ad-Free Experience / Chặn quảng cáo tuyệt đối: Built-in AdShield automatically strips pre-roll, mid-roll, and banner ads so you never have to tap Skip Ad. (Công nghệ AdShield tích hợp sẵn tự động loại bỏ quảng cáo đầu, giữa video và biểu ngữ mà không cần bấm bỏ qua.)
+
+• Featherweight & Blazing Fast / Siêu nhẹ và tốc độ cao: Compiled with Rust and WebAssembly into an APK smaller than 200 KB for instant launches, low battery drain, and smooth playback on older devices. (Biên dịch bằng Rust và WebAssembly với dung lượng chưa tới 200 KB, giúp mở tức thì, tiết kiệm pin và chạy mượt trên máy cấu hình thấp.)
+
+• Smart AI Server Routing / Máy chủ AI thông minh: Automatically locates the fastest 4K/1080p stream and switches to direct playback when public proxies fail to prevent zero-server errors. (Tự động tìm luồng phát 4K/1080p nhanh nhất và chuyển sang phát trực tiếp khi máy chủ trung gian gián đoạn.)
+
+• Built-in Media Downloader / Tải video trực tiếp: Save videos and audio tracks directly to local storage for offline viewing anytime. (Lưu nhanh video và nhạc yêu thích trực tiếp về bộ nhớ máy để xem ngoại tuyến mọi lúc.)
+
+• Local Privacy & TV Remote / Riêng tư và điều khiển TV: Manage custom playlists and local watch history on-device with multi-language UI and full Android TV remote navigation. (Tự do tạo danh sách phát, lưu lịch sử xem ngay trên máy để bảo mật riêng tư cùng giao diện đa ngôn ngữ hỗ trợ điều khiển từ xa trên TV.)
+
+---
+
+🚀 Installation Guide / Hướng dẫn cài đặt
+
+---
+
+1. Download APK / Tải gói cài đặt: Grab the latest file from the Releases section on the right sidebar. (Tải tệp cài đặt mới nhất từ mục Releases phía cột bên phải.)
+   
+2. Allow Permissions / Cấp quyền cài đặt: Open the downloaded file and enable installation from unknown sources when prompted by Android. (Mở tệp vừa tải về và cho phép cài đặt ứng dụng từ nguồn không xác định khi hệ thống yêu cầu.)
+
+   
+3. Launch & Stream / Khởi chạy và trải nghiệm: Open tuiSee to search, watch 4K videos ad-free, or download content immediately. (Mở ứng dụng tuiSee để tìm kiếm, xem video 4K không quảng cáo hoặc tải nội dung về máy ngay lập tức.)
+
+---
+
+<div align="center">
+<a href="https://github.com/dinoking-iot/tuiSee/releases/latest">
+<img src="https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest APK" />
+</a>
+</div>
+
+
+---
+
+🤝 Community & Feedback / Cộng đồng & Phản hồi
+
+• Developer / Tác giả: dinoking
+
+• Issue Reports / Báo cáo sự cố: Open an issue in the repository or share feedback with the community if you encounter playback issues. (Mở mục Issues tại kho lưu trữ hoặc gửi phản hồi cho cộng đồng nếu gặp sự cố khi phát video.)
+
+---
+
+If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
