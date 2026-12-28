@@ -1,6 +1,5 @@
 <div aglin="center">
-<h1> 📺 tuiSee</h1>
-<p>
+<h1>  📺 tuiSee </h1>
  
 > **Fast, Lightweight Video Client • Hardware-Friendly Playback • Android TV & Mobile Ready**
 
@@ -13,8 +12,7 @@
 
 [📥 **Download tuiSee APK Latest**](https://github.com/dinoking-iot/tuiSee/releases/latest)
 
-</p>
- </div>
+</div>
 
 ---
 
