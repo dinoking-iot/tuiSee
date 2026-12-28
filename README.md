@@ -1,92 +1,87 @@
-<div align="center">
-<h1>📺 tuiSee</h1>
-<p>
-<img src="https://img.shields.io/badge/Platform-Android_%26_Android_TV-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
-<img src="https://img.shields.io/badge/Core-Rust_%2B_WebAssembly-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
-<img src="https://img.shields.io/badge/Version-v3.9.1-blue?style=for-the-badge" alt="Version" />
-<img src="https://img.shields.io/badge/Size-Under_200KB-brightgreen?style=for-the-badge" alt="Size" />
-<img src="https://img.shields.io/badge/Ad--Free-100%25_Blocked-orange?style=for-the-badge" alt="Ad-Free" />
-</p>
-</div>
+<div aglin="center">
+<h1> 📺 tuiSee</h1>
 
+> **Fast, Lightweight Video Client • Hardware-Friendly Playback • Android TV & Mobile Ready**
 
-> EN: A featherweight Android & Android TV application under 200KB powered by Rust and WebAssembly for 100% ad-free YouTube streaming, 4K playback, and offline video downloads.
+> **Trình phát video siêu nhẹ, mượt mà • Tối ưu phần cứng • Tương thích hoàn hảo Android TV & Điện thoại**
 
-> VI: Ứng dụng Android và Android TV siêu nhẹ dưới 200KB được xây dựng trên lõi Rust và WebAssembly, giúp xem YouTube không quảng cáo, phát video 4K mượt mà và tải xuống ngoại tuyến.
+[![Version](https://img.shields.io/badge/Version-v3.9.12-E53935?style=for-the-badge&logo=github)](https://github.com/dinoking-iot/tuiSee/releases)
+[![Core](https://img.shields.io/badge/Core-Rust_+_Native-DEA584?style=for-the-badge&logo=rust)](#highlights--điểm-nhấn-cập-nhật)
+[![Android](https://img.shields.io/badge/Platform-Android_Mobile_%26_TV-3DDC84?style=for-the-badge&logo=android)](#installation--cài-đặt)
+[![Signature](https://img.shields.io/badge/APK_Sign-v1_+_v2_+_v3-00B0FF?style=for-the-badge&logo=shield)](#)
 
----
+[📥 **Download tuiSee APK Latest**](https://github.com/dinoking-iot/tuiSee/releases/latest)
 
-📱 Screenshots / Giao diện thực tế
-
-<p align="center">
-<img src="./tuisee1.png" width="300" alt="tuiSee Screenshot 1" />
-<img src="./tuisee2.png" width="300" alt="tuiSee Screenshot 2" />
-<img src="./tuisee3.png" width="300" alt="tuiSee Screenshot 3" />
-<img src="./tuisee4.png" width="300" alt="tuiSee Screenshot 4" />
-</p>
+ </div>
 
 ---
 
-📊 Technical Specs / Thông số kỹ thuật
+## 🌟 Overview / Tổng quan
 
 ---
 
-• OS Support / Hệ điều hành: Android & Android TV
+🇬🇧 **tuiSee** builds upon the confirmed MSE codec fix to deliver noticeably faster app startup, smoother hardware-friendly video playback on TV boxes and older phones, full Android TV D-pad navigation, and cleaner diagnostic logs.
 
-• Core Engine / Lõi xử lý: Rust + WebAssembly
-
-• Package Size / Dung lượng gói: Under 200 KB (Dưới 200 KB)
-
-• Max Resolution / Độ phân giải tối đa: Up to 4K Ultra HD (Lên tới 4K)
-
-• Root Access / Quyền hệ thống: Not required (Không cần root)
+🇻🇳 **tuiSee** kế thừa bản vá codec MSE ổn định, mang đến tốc độ khởi động nhanh tức thì, khả năng phát video mượt mà nhẹ máy cho Android TV Box lẫn điện thoại cấu hình thấp, hỗ trợ điều khiển D-pad chuẩn TV và bộ lọc nhật ký lỗi thông minh hơn.
 
 ---
 
-✨ Key Highlights / Điểm nổi bật
+## ✨ Highlights / Điểm nhấn cập nhật 
 
 ---
 
-• 100% Ad-Free Experience / Chặn quảng cáo tuyệt đối: Built-in AdShield automatically strips pre-roll, mid-roll, and banner ads so you never have to tap Skip Ad. (Công nghệ AdShield tích hợp sẵn tự động loại bỏ quảng cáo đầu, giữa video và biểu ngữ mà không cần bấm bỏ qua.)
+### 🚀 Instant Boot & Smarter Server Failover / Khởi động tức thì & Chuyển node thông minh
 
-• Featherweight & Blazing Fast / Siêu nhẹ và tốc độ cao: Compiled with Rust and WebAssembly into an APK smaller than 200 KB for instant launches, low battery drain, and smooth playback on older devices. (Biên dịch bằng Rust và WebAssembly với dung lượng chưa tới 200 KB, giúp mở tức thì, tiết kiệm pin và chạy mượt trên máy cấu hình thấp.)
+- 🇬🇧 **Zero-Wait Startup:** No longer blocks app boot waiting for server pings or remote instance-list refreshes. Your last working node is restored immediately while list updates run quietly in the background.
 
-• Smart AI Server Routing / Máy chủ AI thông minh: Automatically locates the fastest 4K/1080p stream and switches to direct playback when public proxies fail to prevent zero-server errors. (Tự động tìm luồng phát 4K/1080p nhanh nhất và chuyển sang phát trực tiếp khi máy chủ trung gian gián đoạn.)
+- 🇻🇳 **Mở app không độ trễ:** Ứng dụng khôi phục ngay node hoạt động gần nhất thay vì chờ ping máy chủ hay tải danh sách instance; việc làm mới danh sách diễn ra ngầm sau khi khởi động.
 
-• Built-in Media Downloader / Tải video trực tiếp: Save videos and audio tracks directly to local storage for offline viewing anytime. (Lưu nhanh video và nhạc yêu thích trực tiếp về bộ nhớ máy để xem ngoại tuyến mọi lúc.)
+- 🇬🇧 **Faster Stream Rotation:** Server probes use shorter timeouts and rotate across the top **5** candidates instead of 8, cutting down buffering wait times.
 
-• Local Privacy & TV Remote / Riêng tư và điều khiển TV: Manage custom playlists and local watch history on-device with multi-language UI and full Android TV remote navigation. (Tự do tạo danh sách phát, lưu lịch sử xem ngay trên máy để bảo mật riêng tư cùng giao diện đa ngôn ngữ hỗ trợ điều khiển từ xa trên TV.)
+- 🇻🇳 **Chuyển luồng nhanh hơn:** Giảm thời gian chờ (timeout) khi dò máy chủ và tối ưu xoay vòng qua **5** node tốt nhất thay vì 8, giúp vào video nhanh hơn rõ rệt.
+
+### 🎞️ Adaptive Quality & Hardware-Friendly Codecs / Tự động chất lượng & Ưu tiên giải mã phần cứng
+
+- 🇬🇧 **Balanced Auto Quality:** Targets a rock-solid **1080p** by default (automatically stepping down to **720p** on very low-end hardware). **4K** remains available anytime via manual selection.
+
+- 🇻🇳 **Chất lượng tự động thông minh:** Mặc định nhắm tới **1080p** ổn định (tự hạ về **720p** trên thiết bị cấu hình quá yếu). Độ phân giải **4K** vẫn sẵn sàng khi bạn chọn thủ công.
+
+- 🇬🇧 **AVC/H.264 First:** Prioritizes `AVC/H.264` over `VP9/AV1` at matching resolutions, drastically lowering CPU/decoder load and heat on older phones and budget TV boxes.
+
+- 🇻🇳 **Ưu tiên AVC/H.264:** Ưu tiên chọn luồng `AVC/H.264` trước `VP9/AV1` ở cùng độ phân giải, giảm tải tối đa cho bộ giải mã phần cứng và chống nóng máy trên TV Box hay máy đời cũ.
+
+### 🎮 Native Android TV & D-Pad Control / Điều khiển chuẩn Android TV & Remote D-Pad
+
+- 🇬🇧 **Full Remote Navigation:** The video player is now focusable—pressing directional arrow keys reveals on-screen controls, dedicated hardware `Play/Pause` media keys work natively, and pressing `Back` hides controls first before exiting the player.
+
+- 🇻🇳 **Tương thích trọn vẹn Remote TV:** Khung phát video hỗ trợ focus trực tiếp—bấm phím điều hướng để hiện thanh điều khiển, hỗ trợ nút cứng `Play/Pause` trên điều khiển, và bấm `Back` lần đầu sẽ ẩn thanh điều khiển trước khi thoát trình phát.
+
+### 🔇 Quieter, Cleaner Diagnostics / Nhật ký chẩn đoán gọn gàng, chính xác
+
+- 🇬🇧 **Noise-Free Logs:** Expected public-instance probe errors (`401`, `403`, `404`, `410`, `429`, or request aborts on `/config`, test streams, instance lists, and SponsorBlock) no longer spam diagnostic logs, while real stream/playback failures remain strictly tracked.
+
+- 🇻🇳 **Loại bỏ nhiễu log:** Các lỗi dò tìm node công cộng thông thường (`401`, `403`, `404`, `410`, `429` hoặc ngắt kết nối tạm thời ở `/config`, danh sách instance, SponsorBlock) không còn làm rác nhật ký hệ thống, chỉ giữ lại các lỗi phát video thực sự.
 
 ---
 
-🚀 Installation Guide / Hướng dẫn cài đặt
+## 🚀 Installation / Cài đặt
 
 ---
 
-1. Download APK / Tải gói cài đặt: Grab the latest file from the Releases section on the right sidebar. (Tải tệp cài đặt mới nhất từ mục Releases phía cột bên phải.)
+1. 🇬🇧 Download the signed `tuiSee` latest `.apk` from the [**Releases**](https://github.com/dinoking-iot/tuiSee/releases/latest) page.
    
-2. Allow Permissions / Cấp quyền cài đặt: Open the downloaded file and enable installation from unknown sources when prompted by Android. (Mở tệp vừa tải về và cho phép cài đặt ứng dụng từ nguồn không xác định khi hệ thống yêu cầu.)
+   🇻🇳 Tải tệp cài đặt `.apk` bản `latest` từ trang [**Releases**](https://github.com/dinoking-iot/tuiSee/releases/latest).
+   
+2. 🇬🇧 Install on your **Android Phone**, **Tablet**, or **Android TV / TV Box** (enable *"Install from unknown sources"* if prompted).
 
    
-3. Launch & Stream / Khởi chạy và trải nghiệm: Open tuiSee to search, watch 4K videos ad-free, or download content immediately. (Mở ứng dụng tuiSee để tìm kiếm, xem video 4K không quảng cáo hoặc tải nội dung về máy ngay lập tức.)
+   🇻🇳 Cài đặt lên **Điện thoại Android**, **Máy tính bảng** hoặc **Android TV / TV Box** (cho phép *"Cài đặt ứng dụng từ nguồn không xác định"* nếu được hỏi).
+
+3. 🇬🇧 Launch **tuiSee**—your last working server node loads immediately with zero setup required!  
+
+   🇻🇳 Mở **tuiSee**—ứng dụng tự động khôi phục máy chủ hoạt động gần nhất và sẵn sàng phát ngay lập tức!
 
 ---
 
-<div align="center">
-<a href="https://github.com/dinoking-iot/tuiSee/releases/latest">
-<img src="https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest APK" />
-</a>
-</div>
-
-
----
-
-🤝 Community & Feedback / Cộng đồng & Phản hồi
-
-• Developer / Tác giả: dinoking
-
-• Issue Reports / Báo cáo sự cố: Open an issue in the repository or share feedback with the community if you encounter playback issues. (Mở mục Issues tại kho lưu trữ hoặc gửi phản hồi cho cộng đồng nếu gặp sự cố khi phát video.)
-
----
-
-If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
+## 👤 Credits / Tác giả
+- Designed & built by **dinoking** • [facebook.com/biglinuxviet](https://facebook.com/biglinuxviet)
