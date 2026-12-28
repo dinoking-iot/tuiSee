@@ -6,7 +6,7 @@
 > **Trình phát video siêu nhẹ, mượt mà • Tối ưu phần cứng • Tương thích hoàn hảo Android TV & Điện thoại**
 
 [![Version](https://img.shields.io/badge/Version-v3.9.12-E53935?style=for-the-badge&logo=github)](https://github.com/dinoking-iot/tuiSee/releases)
-[![Core](https://img.shields.io/badge/Core-Rust_+_Native-DEA584?style=for-the-badge&logo=rust)](#highlights--điểm-nhấn-cập-nhật)
+[![Core](https://img.shields.io/badge/Core-Rust__Native-DEA584?style=for-the-badge&logo=rust)](#highlights--điểm-nhấn-cập-nhật)
 [![Android](https://img.shields.io/badge/Platform-Android_Mobile_%26_TV-3DDC84?style=for-the-badge&logo=android)](#installation--cài-đặt)
 [![Signature](https://img.shields.io/badge/APK_Sign-v1_+_v2_+_v3-00B0FF?style=for-the-badge&logo=shield)](#)
 
